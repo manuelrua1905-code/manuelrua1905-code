@@ -22,9 +22,11 @@ Busco mi primera oportunidad laboral en tecnología para aplicar mis conocimient
 - **Programabilidad SQL:** funciones, procedimientos almacenados y disparadores.
 - **Documentación académica:** historias de usuario, datos de prueba y scripts de validación.
 
-## Proyecto destacado: SNATCHUP
+## Proyecto destacado: [SNATCHUP](https://github.com/manuelrua1905-code/snatchup-sqlserver)
 
-Proyecto académico de bases de datos orientado a la gestión deportiva. El material del proyecto incluye la administración de atletas, entrenadores, grupos, sesiones de entrenamiento, asistencia y pagos.
+Proyecto académico de bases de datos orientado a la gestión deportiva, desarrollado en equipo. El material del proyecto incluye la administración de atletas, entrenadores, grupos, sesiones de entrenamiento, asistencia y pagos.
+
+**47 tablas · 27 vistas · 10 funciones · 11 procedimientos · 18 disparadores · 41 índices · pruebas automáticas.**
 
 ### Alcance del proyecto
 
@@ -35,11 +37,11 @@ Proyecto académico de bases de datos orientado a la gestión deportiva. El mate
 - Funciones, procedimientos almacenados y disparadores para implementar reglas de negocio.
 - Datos de prueba, scripts de validación y documentación del diseño.
 
-Este proyecto forma parte de mi experiencia académica con bases de datos relacionales.
+👉 **Código, diagramas e instrucciones:** [github.com/manuelrua1905-code/snatchup-sqlserver](https://github.com/manuelrua1905-code/snatchup-sqlserver)
 
 ## Otros proyectos
 
-**Diseño de aplicaciones con Java y Apache NetBeans**  
+**Diseño de aplicaciones con Java y Apache NetBeans**
 Proyectos académicos en los que he utilizado Java y NetBeans para el diseño de aplicaciones.
 
 ## Idiomas
@@ -56,4 +58,3 @@ Puedes encontrar mis proyectos y mi actividad en [mi perfil de GitHub](https://g
 ## Contacto
 
 Correo: [manuelrua1905@gmail.com](mailto:manuelrua1905@gmail.com)
-
